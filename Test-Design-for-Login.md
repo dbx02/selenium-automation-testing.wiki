@@ -34,3 +34,7 @@ The login  page is open.
 1. User is not able to login into the app and a validation msg will appear informing the user that the credentials are not valid.
  
 
+
+<img width="1271" alt="Screenshot 2024-08-16 at 16 46 22" src="https://github.com/user-attachments/assets/55ad1041-8fe8-4edc-97b7-5c42ebcc3831">
+
+
