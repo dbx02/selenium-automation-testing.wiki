@@ -27,8 +27,6 @@ The homepage page is open.
 1. clicking the btn thw pop-up window appears with other options
 
 
- 
-<img width="1191" alt="Screenshot 2024-08-16 at 17 06 56" src="https://github.com/user-attachments/assets/817ae386-b491-4734-a2a4-16b0679a51ec">
 
 
 
