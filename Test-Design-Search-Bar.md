@@ -21,6 +21,4 @@ Homepage is open
 1. User can not press enter if the search field is empty
 
 
-<img width="1227" alt="Screenshot 2024-08-16 at 17 03 48" src="https://github.com/user-attachments/assets/88594255-8fb3-4981-87f5-fbef494d8066">
-
 
