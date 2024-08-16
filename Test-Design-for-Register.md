@@ -48,8 +48,3 @@ The registration page is open.
 1. User is not able to register into the application and the validation msg for empty field is displayed for username. Also the validation msg for wrong email and password format is triggered.
 1. User is not able to register into the application and the validation msg for empty field is displayed for email.
 
-
-<img width="519" alt="Screenshot 2024-08-16 at 16 56 30" src="https://github.com/user-attachments/assets/19b5a86c-d429-4da9-92e8-fca41bef3999">
-
-<img width="520" alt="Screenshot 2024-08-16 at 16 56 44" src="https://github.com/user-attachments/assets/7033105f-b1ac-419e-a501-071b35ca3fa7">
-
