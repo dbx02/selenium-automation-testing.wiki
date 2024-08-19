@@ -31,13 +31,17 @@
 
 
 **TC_3**
+
 **Title:** Remove a product by clicking the "Delete/Bin" button and confirm the product is removed from the list.
+
 **Description:** User will delete a product from the Shopping list
+
 **Preconditions:** The Lista de cumparaturi page is open and a product is already added in the list
+
 **Steps:** 
 1. Scroll down to delete button
 1. Click the delete button
- 
+
 **Expected result:** User is able to click the delete button, and the item will no longer be in the shopping list
 
 
